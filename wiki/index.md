@@ -1,14 +1,14 @@
 ---
 okf_version: "0.1"
 type: index
-title: LLM Wiki Index
-description: 知识库总索引
+title: LLMWiki Index
+description: 知识库索引
 timestamp: 2026-06-20T00:00:00Z
 ---
 
 # LLMWiki
 
-个人 AI 知识中枢，基于 [OKF 规范](https://github.com/GoogleCloudPlatform/knowledge-catalog) + LLMWiki 三层架构。
+个人 AI 知识库
 
 ## 内容目录
 
@@ -19,10 +19,10 @@ timestamp: 2026-06-20T00:00:00Z
 - [Transcripts](raw/transcripts/) - 访谈/会议记录
 
 ### 实体页 (Entities)
-- [Entities](entities/) - 人、公司、产品、项目
+- [Entities](entities/) - 人、公司、产品、项目、事件
 
 ### 概念页 (Concepts)
-- [Concepts](concepts/) - 技术、理论、方法
+- [Concepts](concepts/) - 技术、理论、方法、框架
 
 ### 对比分析 (Comparisons)
 - [Comparisons](comparisons/) - 对比分析页

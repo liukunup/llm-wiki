@@ -32,6 +32,7 @@ timestamp: 2026-06-20T00:00:00Z
 ### 资源类型 (Raw)
 - `article` - 文章
 - `paper` - 论文
+- `asset` - 资源
 - `transcript` - 访谈/会议记录
 
 ### 元类型 (Meta)
@@ -60,7 +61,7 @@ timestamp: 2026-06-20T00:00:00Z
 
 ```yaml
 ---
-type: <类型>                # 必需
+type: <类型>                # 必填
 title: <标题>               # 推荐
 description: <一句话摘要>    # 推荐
 tags: [<标签>]              # 推荐

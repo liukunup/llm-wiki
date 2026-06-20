@@ -2,7 +2,7 @@
 okf_version: "0.1"
 type: index
 title: Entities
-description: 实体页 - 人、公司、产品、项目等
+description: 实体页 - 人、公司、产品、项目、事件等
 timestamp: 2026-06-20T00:00:00Z
 ---
 

@@ -2,7 +2,7 @@
 type: meta
 title: Agent Instructions
 description: AI Agent 操作指南
-tags: [meta, agent, hermes-agent]
+tags: [meta, agent, hermes-agent, openclaw]
 timestamp: 2026-06-20T00:00:00Z
 ---
 
@@ -28,13 +28,13 @@ timestamp: 2026-06-20T00:00:00Z
 
 ```markdown
 ---
-type: <类型>                # 必需: entity, concept, comparison, query
+type: <类型>                # 必填: entity, concept, comparison, query
 title: <标题>               # 推荐
 description: <一句话摘要>    # 推荐
 tags: [tag1, tag2]         # 推荐
-timestamp: <ISO 8601>      # 必需
-created: <ISO 8601>        # 推荐
-updated: <ISO 8601>        # 必需
+timestamp: <ISO 8601>      # 必填
+created: <ISO 8601>        # 必填
+updated: <ISO 8601>        # 必填
 sources:                   # 参考来源
   - <URL>
 ---
@@ -68,7 +68,7 @@ sources:                   # 参考来源
 我将执行以下步骤：
 1. 抓取文章内容
 2. 分析关键实体：[Entity A], [Concept B]
-3. 创建 raw/articles/example-article-2026.md
+3. 创建 raw/articles/example-article.md
 4. 创建 entities/entity-a.md
 5. 创建 concepts/concept-b.md
 6. 建立链接

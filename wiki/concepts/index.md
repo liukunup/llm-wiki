@@ -2,13 +2,13 @@
 okf_version: "0.1"
 type: index
 title: Concepts
-description: 概念页 - 技术、理论、方法论
+description: 概念页 - 技术、理论、方法论、框架
 timestamp: 2026-06-20T00:00:00Z
 ---
 
 # Concepts
 
-概念页目录。概念是抽象的思想、理论、方法。
+概念页目录。概念是抽象的思想、理论、方法、框架。
 
 ## 标签体系
 

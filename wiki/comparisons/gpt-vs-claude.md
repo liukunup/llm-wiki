@@ -10,7 +10,7 @@ updated: 2026-06-20T00:00:00Z
 
 # GPT vs Claude
 
-OpenAI GPT 系列与 Anthropic Claude 模型的对比分析。
+OpenAI GPT 与 Anthropic Claude 的对比分析。
 
 ## 概览
 
