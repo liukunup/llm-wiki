@@ -16,3 +16,4 @@ timestamp: 2026-06-20T00:00:00Z
 - **Creation**: 摄入 Hermes Agent 官方文档 → raw/articles/hermes-agent-docs-2026.md
 - **Creation**: 创建 OpenClaw 实体页 → entities/openclaw.md
 - **Creation**: 创建 Hermes Agent vs OpenClaw 对比页 → comparisons/hermes-agent-vs-openclaw.md
+- **Lint Fix**: 修复孤立页面 - 添加 openai.md → gpt-vs-claude 链接，添加 transformer-architecture.md → why-rlhf-needed 链接

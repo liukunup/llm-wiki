@@ -26,6 +26,10 @@ OpenAI 是一家 AI 研究与应用公司，总部位于旧金山。
 - Ilya Sutskever (首席科学家)
 - Greg Brockman (总裁)
 
+## 竞品对比
+
+- [[GPT vs Claude]] - OpenAI GPT 与 Anthropic Claude 的对比分析
+
 ## 关联
 
 - 竞争对手: [[Anthropic]], [[Google DeepMind]]
