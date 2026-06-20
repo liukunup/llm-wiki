@@ -1,31 +1,34 @@
-# llm-wiki
+# LLM Wiki
 
-个人 AI 知识中枢 - 基于 [OKF 规范](https://github.com/GoogleCloudPlatform/knowledge-catalog) + [LLMWiki 三层架构](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f) + [Obsidian](https://obsidian.md/)。
+个人 AI 知识中枢 - 基于 [OKF 规范](https://github.com/GoogleCloudPlatform/knowledge-catalog) + [LLMWiki 三层架构](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f) + [Obsidian](https://obsidian.md/)
 
 ## 目录结构
 
-```
-wiki/
+```plaintext
+${HOME}/wiki/
 ├── SCHEMA.md                    # 领域定义、标签体系、规范
 ├── index.md                     # 内容总索引
 ├── log.md                       # 变更日志
 ├── raw/                         # Layer 1: 原始资料 (只读)
-│   ├── articles/               #    - 网页文章
-│   ├── papers/                 #    - 论文 PDF
-│   └── transcripts/           #    - 访谈/会议记录
+│   ├── articles/                #    - 网页文章
+│   ├── papers/                  #    - 论文 PDF
+│   ├── transcripts/             #    - 访谈/会议记录
+│   └── assets/                  #    - 资源文件
 ├── entities/                    # Layer 2: 实体页
-│   └── <entity>.md            #    - person, company, product, project, event
+│   └── <entity>.md              #    - person, company, product, project, event
 ├── concepts/                    # Layer 2: 概念页
-│   └── <concept>.md           #    - technology, theory, method, framework
+│   └── <concept>.md             #    - technology, theory, method, framework
 ├── comparisons/                 # Layer 2: 对比分析
-│   └── <a>-vs-<b>.md          #    - 对比页
-└── queries/                     # Layer 2: 问题与答案
-    └── <question>.md           #    - 有价值的问题与答案
+│   └── <a>-vs-<b>.md            #    - 对比页
+├── queries/                     # Layer 2: 问题与答案
+│   └── <question>.md            #    - 有价值的问题与答案
+├── AGENT.md                     # 告诉 AI Agent 如何摄入知识
+└── CLAUDE.md                    # 告诉 Claude 如何摄入知识（软链接）
 ```
 
 ## 规范
 
-### OKF 规范
+### Open Knowledge Format 规范
 
 每个 `.md` 文件包含 YAML frontmatter：
 
@@ -69,16 +72,8 @@ updated: 2026-06-20T00:00:00Z  # Obsidian 推荐
 3. 建立双向链接（至少 2 个）
 4. 更新 `index.md` 和 `log.md`
 
-### 标签查询 (Dataview)
-
-```javascript
-TABLE tags, file.day FROM "entities"
-WHERE contains(tags, "company")
-SORT file.day DESC
-```
-
 ## 相关项目
 
-- [Karpathy LLMWiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f)
-- [OKF Specification](https://github.com/GoogleCloudPlatform/knowledge-catalog)
 - [Hermes Agent](https://hermes-agent.nousresearch.com/docs/)
+- [Karpathy LLMWiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f)
+- [Open Knowledge Format SPEC](https://github.com/GoogleCloudPlatform/knowledge-catalog/blob/main/okf/SPEC.md)

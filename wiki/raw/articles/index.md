@@ -12,10 +12,10 @@ timestamp: 2026-06-20T00:00:00Z
 
 ## 内容
 
-暂无文章。摄入第一篇文章后将在此列出。
+- [Hermes Agent 官方文档](hermes-agent-docs-2026.md) - 有记忆的开源 AI 智能体
 
 ## 来源规范
 
-- 每篇文章保存为 `raw/articles/<title>-<date>.md`
+- 每篇文章保存为 `raw/articles/<title>.md`
 - frontmatter 中 `resource` 字段填原始 URL
 - frontmatter 中 `type` 为 `article`

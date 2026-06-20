@@ -16,6 +16,6 @@ timestamp: 2026-06-20T00:00:00Z
 
 ## 来源规范
 
-- 每条记录保存为 `raw/transcripts/<event>-<date>.md`
+- 每条记录保存为 `raw/transcripts/<event>.md`
 - frontmatter 中 `resource` 字段填原始链接
 - frontmatter 中 `type` 为 `transcript`

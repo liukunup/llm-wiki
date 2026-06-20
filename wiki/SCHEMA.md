@@ -60,14 +60,14 @@ timestamp: 2026-06-20T00:00:00Z
 
 ```yaml
 ---
-type: <类型>              # 必需
-title: <标题>            # 推荐
-description: <一句话摘要> # 推荐
-tags: [<标签>]           # 推荐
-timestamp: <ISO 8601>    # 推荐
-sources: [<来源链接>]    # 推荐
-created: <ISO 8601>      # Obsidian 推荐
-updated: <ISO 8601>      # Obsidian 推荐
+type: <类型>                # 必需
+title: <标题>               # 推荐
+description: <一句话摘要>    # 推荐
+tags: [<标签>]              # 推荐
+timestamp: <ISO 8601>      # 推荐
+sources: [<来源链接>]       # 推荐
+created: <ISO 8601>        # Obsidian 推荐
+updated: <ISO 8601>        # Obsidian 推荐
 ---
 ```
 

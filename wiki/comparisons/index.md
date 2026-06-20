@@ -10,6 +10,10 @@ timestamp: 2026-06-20T00:00:00Z
 
 对比分析页目录。用于对比多个实体或概念。
 
+## 内容
+
+- [Hermes Agent vs OpenClaw](hermes-agent-vs-openclaw.md) - 两大开源 AI 智能体对比
+
 ## 用途
 
 - 产品对比: `openai-vs-anthropic.md`
@@ -39,7 +43,7 @@ timestamp: 2026-06-20T00:00:00Z
 # 对比维度
 
 | 维度 | A | B |
-|------|---|---|
+|---|---|---|
 | 性能 | ... | ... |
 | 成本 | ... | ... |
 

@@ -16,7 +16,7 @@ timestamp: 2026-06-20T00:00:00Z
 assets/
 ├── images/      # 图片
 ├── diagrams/    # 图表
-└── figures/    # 图表源文件
+└── figures/     # 图表源文件
 ```
 
 ## 资源引用
@@ -29,5 +29,5 @@ assets/
 
 ## 命名规范
 
-- 图片: `<source>-<description>-<date>.<ext>`
-- 示例: `transformer-attention-mechanism-2026.png`
+- 图片: `<source>-<description>.<ext>`
+- 示例: `transformer-attention-mechanism.png`

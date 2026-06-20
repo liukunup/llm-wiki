@@ -2,7 +2,7 @@
 type: meta
 title: Agent Instructions
 description: AI Agent 操作指南
-tags: [meta, agent, hermes]
+tags: [meta, agent, hermes-agent]
 timestamp: 2026-06-20T00:00:00Z
 ---
 
@@ -17,7 +17,7 @@ timestamp: 2026-06-20T00:00:00Z
 当用户提供文章、论文或文档时：
 
 1. 抓取原文内容
-2. 保存至 `raw/articles/`、`raw/papers/` 或 `raw/transcripts/`
+2. 保存至 `raw/articles/`、`raw/papers/`、`raw/assets/` 或 `raw/transcripts/`
 3. 分析内容，提取关键实体和概念
 4. 在 `entities/` 和 `concepts/` 创建对应页面
 5. 使用 `[[wikilinks]]` 建立双向链接（至少 2 个）
@@ -28,14 +28,14 @@ timestamp: 2026-06-20T00:00:00Z
 
 ```markdown
 ---
-type: <类型>                    # 必需: entity, concept, comparison, query
-title: <标题>                   # 推荐
-description: <一句话摘要>        # 推荐
-tags: [tag1, tag2]             # 推荐
-timestamp: <ISO 8601>          # 必需
-created: <ISO 8601>            # 推荐
-updated: <ISO 8601>            # 必需
-sources:                        # 参考来源
+type: <类型>                # 必需: entity, concept, comparison, query
+title: <标题>               # 推荐
+description: <一句话摘要>    # 推荐
+tags: [tag1, tag2]         # 推荐
+timestamp: <ISO 8601>      # 必需
+created: <ISO 8601>        # 推荐
+updated: <ISO 8601>        # 必需
+sources:                   # 参考来源
   - <URL>
 ---
 

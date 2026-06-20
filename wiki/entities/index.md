@@ -10,6 +10,11 @@ timestamp: 2026-06-20T00:00:00Z
 
 实体页目录。实体是具体的、可辨认的存在。
 
+## 内容
+
+- [OpenAI](openai.md) - AI 研究与应用公司
+- [OpenClaw](openclaw.md) - 开源个人 AI 助手
+
 ## 子类
 
 - [Person](entities/person.md) - 人物
