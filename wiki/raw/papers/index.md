@@ -16,6 +16,6 @@ timestamp: 2026-06-20T00:00:00Z
 
 ## 来源规范
 
-- 每篇论文保存为 `raw/papers/<title>.md`
+- 每篇论文保存为 `raw/papers/<YYYYMMDD>-<title>.md`（日期格式如 20260501）
 - frontmatter 中 `resource` 字段填 arXiv URL 或 DOI
 - frontmatter 中 `type` 为 `paper`
