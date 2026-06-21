@@ -25,7 +25,7 @@ timestamp: 2026-06-20T00:00:00Z
 
 ## 命名规范
 
-- 文件名: `openai.md`, `chatgpt.md`, `hermes-agent.md`
+- 文件名: `<YYYYMMDD>-<entity-name>.md`（日期格式如 20260501）
 - frontmatter `type` 填写具体类型: `person`, `company`, `product`, `project`, `event`
 
 ## 示例

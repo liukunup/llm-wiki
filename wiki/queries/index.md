@@ -18,7 +18,7 @@ timestamp: 2026-06-20T00:00:00Z
 
 ## 命名规范
 
-- 文件名: `<question-slug>.md`
+- 文件名: `<YYYYMMDD>-<question-slug>.md`（日期格式如 20260501）
 - frontmatter `type` 为 `query`
 
 ## 示例

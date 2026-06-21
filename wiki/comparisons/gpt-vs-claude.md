@@ -6,6 +6,9 @@ tags: [comparison, llm, gpt, claude]
 timestamp: 2026-06-20T00:00:00Z
 created: 2026-06-20T00:00:00Z
 updated: 2026-06-20T00:00:00Z
+sources:
+  - https://openai.com
+  - https://anthropic.com
 ---
 
 # GPT vs Claude

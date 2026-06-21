@@ -68,7 +68,7 @@ sources:                   # 参考来源
 我将执行以下步骤：
 1. 抓取文章内容
 2. 分析关键实体：[Entity A], [Concept B]
-3. 创建 raw/articles/example-article.md
+3. 创建 raw/articles/YYYYMMDD-example-article.md
 4. 创建 entities/entity-a.md
 5. 创建 concepts/concept-b.md
 6. 建立链接
