@@ -7,6 +7,8 @@ timestamp: 2026-06-20T00:00:00Z
 created: 2026-06-20T00:00:00Z
 updated: 2026-06-20T00:00:00Z
 resource: https://openai.com
+sources:
+  - https://openai.com
 ---
 
 # OpenAI

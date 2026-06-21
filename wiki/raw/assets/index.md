@@ -29,5 +29,5 @@ assets/
 
 ## 命名规范
 
-- 图片: `<source>-<description>.<ext>`
-- 示例: `transformer-attention-mechanism.png`
+- 图片: `<YYYYMMDD>-<source>-<description>.<ext>`（日期格式如 20260501）
+- 示例: `20260501-transformer-attention-mechanism.png`
